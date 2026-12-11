@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a3552" />
+      <stop offset="52%" stop-color="#3c315e" />
+      <stop offset="100%" stop-color="#5c3a4f" />
+    </linearGradient>
+    <linearGradient id="glow" x1="18" y1="14" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ececea" />
+      <stop offset="100%" stop-color="#d8d6e8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <!-- Minimal geometric owl eyes + beak mark -->
+  <path
+    d="M15 21.5L21 26C23.5 24.3 26.8 23.5 32 23.5C37.2 23.5 40.5 24.3 43 26L49 21.5V34C49 43.5 41.6 50 32 50C22.4 50 15 43.5 15 34V21.5Z"
+    fill="url(#glow)"
+  />
+  <circle cx="24.5" cy="34" r="5" fill="#181b26" />
+  <circle cx="39.5" cy="34" r="5" fill="#181b26" />
+  <circle cx="25.8" cy="32.7" r="1.7" fill="#3dd68c" />
+  <circle cx="40.8" cy="32.7" r="1.7" fill="#3dd68c" />
+  <path d="M32 37.5L35 41.5H29L32 37.5Z" fill="#ff8b5d" />
+</svg>
